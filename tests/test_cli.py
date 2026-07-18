@@ -21,7 +21,8 @@ def test_version_flag(capsys: pytest.CaptureFixture[str]) -> None:
 def test_no_args_prints_help(capsys: pytest.CaptureFixture[str]) -> None:
     rc = main([])
     assert rc == 0
-    assert "usage: storybook-cli" in capsys.readouterr().out
+    # prog is the runnable console command ("storybook"), not the dist name.
+    assert "usage: storybook" in capsys.readouterr().out
 
 
 def test_unknown_command_errors(capsys: pytest.CaptureFixture[str]) -> None:

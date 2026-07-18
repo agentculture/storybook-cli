@@ -19,8 +19,8 @@ Agent-first CLI and agent that helps an agent build a site or artifact to reflec
 ```bash
 uv sync
 uv run pytest -n auto                 # run the test suite
-uv run storybook-cli whoami  # identity from culture.yaml
-uv run storybook-cli learn   # self-teaching prompt (add --json)
+uv run storybook whoami  # identity from culture.yaml
+uv run storybook learn   # self-teaching prompt (add --json)
 uv run teken cli doctor . --strict    # the agent-first rubric gate CI runs
 ```
 
@@ -41,11 +41,12 @@ error, `3+` reserved.
 
 ## Make it your own
 
-1. Rename the package `storybook/` and the `storybook-cli`
-   CLI/dist name throughout `pyproject.toml`, the package, `tests/`,
-   `sonar-project.properties`, and this `README.md`. The name is hard-coded in
-   ~100 places, so list every occurrence first — see the `git grep` discovery
-   command in [`CLAUDE.md`](CLAUDE.md), the authoritative rename procedure.
+1. Rename the `storybook/` package (and the `storybook` command) plus the
+   `storybook-cli` dist/brand name throughout `pyproject.toml`, the package,
+   `tests/`, `sonar-project.properties`, and this `README.md`. The names are
+   hard-coded in ~100 places, so list every occurrence first — see the `git grep`
+   discovery command in [`CLAUDE.md`](CLAUDE.md), the authoritative rename
+   procedure.
 2. Edit `culture.yaml` with your `suffix` and `backend`.
 3. Rewrite `CLAUDE.md` for your agent and run `/init`.
 4. Re-vendor only the skills you need from guildmaster (see
