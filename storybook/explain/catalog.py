@@ -20,12 +20,12 @@ buildable/deployable package baseline. Clone it, rename the package, edit
 
 ## Verbs
 
-- `storybook-cli whoami` — identity probe from `culture.yaml`.
-- `storybook-cli learn` — structured self-teaching prompt.
-- `storybook-cli explain <path>` — markdown docs for any noun/verb.
-- `storybook-cli overview` — descriptive snapshot of the agent.
-- `storybook-cli doctor` — check the agent-identity invariants.
-- `storybook-cli cli overview` — describe the CLI surface.
+- `storybook whoami` — identity probe from `culture.yaml`.
+- `storybook learn` — structured self-teaching prompt.
+- `storybook explain <path>` — markdown docs for any noun/verb.
+- `storybook overview` — descriptive snapshot of the agent.
+- `storybook doctor` — check the agent-identity invariants.
+- `storybook cli overview` — describe the CLI surface.
 
 ## Exit-code policy
 
@@ -36,8 +36,8 @@ buildable/deployable package baseline. Clone it, rename the package, edit
 
 ## See also
 
-- `storybook-cli explain whoami`
-- `storybook-cli explain doctor`
+- `storybook explain whoami`
+- `storybook explain doctor`
 """
 
 _WHOAMI = """\
@@ -48,8 +48,8 @@ served model, and the package version. Read-only.
 
 ## Usage
 
-    storybook-cli whoami
-    storybook-cli whoami --json
+    storybook whoami
+    storybook whoami --json
 """
 
 _LEARN = """\
@@ -60,8 +60,8 @@ exit-code policy, `--json` support, and the `explain` pointer.
 
 ## Usage
 
-    storybook-cli learn
-    storybook-cli learn --json
+    storybook learn
+    storybook learn --json
 """
 
 _EXPLAIN = """\
@@ -72,9 +72,9 @@ positional), `explain` is global and addressable by path.
 
 ## Usage
 
-    storybook-cli explain storybook-cli
-    storybook-cli explain whoami
-    storybook-cli explain --json <path>
+    storybook explain storybook-cli
+    storybook explain whoami
+    storybook explain --json <path>
 """
 
 _OVERVIEW = """\
@@ -86,8 +86,8 @@ ignored `target` so a stray path never hard-fails.
 
 ## Usage
 
-    storybook-cli overview
-    storybook-cli overview --json
+    storybook overview
+    storybook overview --json
 """
 
 _DOCTOR = """\
@@ -99,8 +99,8 @@ skills-present check. Exits 1 when unhealthy.
 
 ## Usage
 
-    storybook-cli doctor
-    storybook-cli doctor --json
+    storybook doctor
+    storybook doctor --json
 """
 
 _CLI = """\
@@ -111,8 +111,8 @@ itself (distinct from the global `overview`, which describes the agent).
 
 ## Usage
 
-    storybook-cli cli overview
-    storybook-cli cli overview --json
+    storybook cli overview
+    storybook cli overview --json
 """
 
 

@@ -5,6 +5,29 @@ All notable changes to this project will be documented in this file.
 Format follows [Keep a Changelog](https://keepachangelog.com/). This project
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.6.1] - 2026-07-18
+
+### Changed
+
+- **Standardized the runnable command as `storybook`.** The console script has
+  always been `storybook` (`[project.scripts]`), but the argparse `prog`, the
+  `learn` / `explain` self-documentation, and the `README` showed `storybook-cli`
+  invocations — which fail with "Failed to spawn" because `storybook-cli` is only
+  the PyPI *distribution* name, never a console command. `--help` now reports
+  `usage: storybook …`, and every invocation example in the CLI copy and README
+  uses `storybook`. `storybook-cli` is kept as the project / brand / dist name
+  (PyPI, doc `#` titles, `overview` subjects, the Sonar project key, and the
+  `culture.yaml` nick).
+
+### Added
+
+- **Expanded `CLAUDE.md` from the bootstrap seed into a full runtime prompt**
+  (via `/init`): documents the agent-first output contract (`--json`, the
+  stdout/stderr split, structured errors, exit-code policy), the dispatch
+  architecture, the verb/noun extension pattern, the `teken` rubric gate,
+  identity/mesh wiring (`backend: colleague` → `AGENTS.colleague.md`), the
+  vendored-skill policy, CI/versioning, and the authoritative rename procedure.
+
 ## [0.6.0] - 2026-07-18
 
 ### Added

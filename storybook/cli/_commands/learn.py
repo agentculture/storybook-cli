@@ -23,12 +23,12 @@ rename the package, and edit culture.yaml to mint a new agent.
 
 Commands
 --------
-  storybook-cli whoami             Identity from culture.yaml.
-  storybook-cli learn              This self-teaching prompt.
-  storybook-cli explain <path>...  Markdown docs for any noun/verb path.
-  storybook-cli overview           Descriptive snapshot of the agent.
-  storybook-cli doctor             Check the agent-identity invariants.
-  storybook-cli cli overview       Describe the CLI surface itself.
+  storybook whoami             Identity from culture.yaml.
+  storybook learn              This self-teaching prompt.
+  storybook explain <path>...  Markdown docs for any noun/verb path.
+  storybook overview           Descriptive snapshot of the agent.
+  storybook doctor             Check the agent-identity invariants.
+  storybook cli overview       Describe the CLI surface itself.
 
 Machine-readable output
 -----------------------
@@ -44,7 +44,7 @@ Exit-code policy
 
 More detail
 -----------
-  storybook-cli explain storybook-cli
+  storybook explain storybook-cli
 """
 
 
@@ -67,7 +67,7 @@ def _as_json_payload() -> dict[str, object]:
             "2": "environment/setup error",
         },
         "json_support": True,
-        "explain_pointer": "storybook-cli explain <path>",
+        "explain_pointer": "storybook explain <path>",
     }
 
 
